@@ -1,0 +1,21 @@
+{
+  "name": "interactive-gallery",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "nuxt": "^4.2.2",
+    "three": "^0.182.0",
+    "vue": "^3.5.26",
+    "vue-router": "^4.6.4"
+  }
+}
